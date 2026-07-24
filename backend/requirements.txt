@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+google-generativeai
+opencv-python-headless
+pillow
+numpy
+rapidfuzz
+sentence-transformers
+scikit-learn
+pandas
+openpyxl
+python-multipart
+python-dotenv
